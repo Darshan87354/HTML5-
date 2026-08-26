@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="50" fill="#2563eb"/>
+  
+  <!-- Code brackets representing web development -->
+  <g stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left bracket -->
+    <path d="M 30 30 L 25 50 L 30 70"/>
+    
+    <!-- Right bracket -->
+    <path d="M 70 30 L 75 50 L 70 70"/>
+    
+    <!-- Center dot -->
+    <circle cx="50" cy="50" r="3" fill="white"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+# Semantic Portfolio - SEO Configuration
+# Robots.txt for search engine crawlers
+
+# Allow all robots
+User-agent: *
+Allow: /
+
+# Disallow private directories
+Disallow: /private/
+Disallow: /admin/
+Disallow: /*.js$
+Disallow: /*.css$
+
+# Allow common static files
+Allow: /*.js$
+Allow: /*.css$
+Allow: /*.svg$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.gif$
+Allow: /*.webp$
+
+# Specify sitemap location
+Sitemap: https://darshan-portfolio.com/sitemap.xml
+
+# Crawl delay and request rate
+Crawl-delay: 1
+Request-rate: 10/1m
+
+# Google-specific directives
+User-agent: Googlebot
+Disallow: /private/
+Allow: /
+
+# Bing-specific directives
+User-agent: Bingbot
+Disallow: /private/
+Allow: /

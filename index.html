@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Darshan's portfolio - Web Developer and Full-Stack Developer specializing in modern web technologies">
+    <meta name="keywords" content="web development, full-stack developer, HTML5, CSS3, JavaScript, React, Node.js">
+    <meta name="author" content="Darshan">
+    <title>Darshan - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header with Navigation -->
+    <header role="banner">
+        <div class="header-container">
+            <div class="logo">
+                <h1>Darshan</h1>
+                <p class="tagline">Web Developer</p>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button 
+                type="button" 
+                class="menu-toggle" 
+                aria-label="Toggle navigation menu" 
+                aria-expanded="false" 
+                aria-controls="primary-nav">
+                <span class="hamburger"></span>
+            </button>
+            
+            <!-- Primary Navigation -->
+            <nav id="primary-nav" aria-label="Primary navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="skills.html" class="nav-link">Skills</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-content">
+                <h2 id="hero-heading">Welcome to My Portfolio</h2>
+                <p>I'm a passionate Information Science and Engineering student specializing in web development and full-stack technologies.</p>
+                <p>Explore my work and get in touch to collaborate on your next project.</p>
+                <a href="projects.html" class="cta-button">View My Projects</a>
+            </div>
+        </section>
+
+        <!-- Featured Projects Preview -->
+        <section class="featured-projects" aria-labelledby="featured-heading">
+            <h2 id="featured-heading">Featured Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>E-Commerce Platform</h3>
+                    <p>A full-stack e-commerce application built with React and Node.js</p>
+                    <ul class="tech-stack">
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>MongoDB</li>
+                    </ul>
+                    <a href="projects.html#ecommerce-project" class="card-link">Learn more</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>A semantic HTML5 portfolio demonstrating accessibility and SEO best practices</p>
+                    <ul class="tech-stack">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <a href="projects.html#portfolio-project" class="card-link">Learn more</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Task Manager App</h3>
+                    <p>An interactive task management application with local storage</p>
+                    <ul class="tech-stack">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <a href="projects.html#taskmanager-project" class="card-link">Learn more</a>
+                </article>
+            </div>
+            <div class="view-all">
+                <a href="projects.html" class="secondary-button">View All Projects</a>
+            </div>
+        </section>
+
+        <!-- Key Skills Preview -->
+        <section class="skills-preview" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">My Skills</h2>
+            <p>I specialize in building modern, accessible web applications with focus on semantic HTML and user experience.</p>
+            <div class="skills-showcase">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>Python</li>
+                        <li>Java</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <ul>
+                        <li>MongoDB</li>
+                        <li>Git & GitHub</li>
+                        <li>REST APIs</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="skills.html" class="secondary-button">View Detailed Skills</a>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section" aria-labelledby="cta-heading">
+            <h2 id="cta-heading">Let's Work Together</h2>
+            <p>I'm interested in collaborative projects and opportunities to contribute to innovative web solutions.</p>
+            <a href="contact.html" class="cta-button">Get In Touch</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Darshan</h3>
+                <p>Web Developer & Full-Stack Developer</p>
+            </div>
+            
+            <nav aria-label="Footer navigation">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Social media links">
+                <h3>Connect</h3>
+                <ul class="social-links">
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Darshan. All rights reserved.</p>
+            <address>
+                For inquiries, contact: <a href="mailto:darshan@example.com">darshan@example.com</a>
+            </address>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
