@@ -3,50 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn more about Darshan - an Information Science and Engineering student passionate about web development and full-stack technologies">
+    <meta name="description" content="Learn more about Darshan — an Information Science and Engineering student passionate about web development and full-stack technologies.">
     <meta name="keywords" content="about, web developer, full-stack, Information Science, Engineering">
     <meta name="author" content="Darshan">
-    <title>About Darshan - Web Developer Portfolio</title>
+    <title>About — Darshan's Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-    <!-- Skip to main content link -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Header with Navigation -->
+    <!-- ===== HEADER ===== -->
     <header role="banner">
         <div class="header-container">
             <div class="logo">
                 <h1>Darshan</h1>
                 <p class="tagline">Web Developer</p>
             </div>
-            
-            <!-- Mobile Menu Button -->
-            <button 
-                type="button" 
-                class="menu-toggle" 
-                aria-label="Toggle navigation menu" 
-                aria-expanded="false" 
-                aria-controls="primary-nav">
+
+            <div class="nav-wrapper">
+                <nav id="primary-nav" aria-label="Primary navigation">
+                    <ul class="nav-list">
+                        <li><a href="index.html"    class="nav-link">Home</a></li>
+                        <li><a href="about.html"    class="nav-link active" aria-current="page">About</a></li>
+                        <li><a href="projects.html" class="nav-link">Projects</a></li>
+                        <li><a href="skills.html"   class="nav-link">Skills</a></li>
+                        <li><a href="contact.html"  class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <button class="theme-toggle" id="theme-toggle"
+                        aria-label="Switch to dark mode" title="Toggle theme">
+                    <span class="theme-toggle-icon visible" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle-icon hidden"  aria-hidden="true">☀️</span>
+                </button>
+            </div>
+
+            <button type="button"
+                    class="menu-toggle"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="primary-nav">
                 <span class="hamburger"></span>
             </button>
-            
-            <!-- Primary Navigation -->
-            <nav id="primary-nav" aria-label="Primary navigation">
-                <ul class="nav-list">
-                    <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
-                    <li><a href="projects.html" class="nav-link">Projects</a></li>
-                    <li><a href="skills.html" class="nav-link">Skills</a></li>
-                    <li><a href="contact.html" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
         </div>
     </header>
 
-    <!-- Main Content -->
+    <!-- ===== MAIN ===== -->
     <main id="main-content">
+
         <!-- Page Header -->
         <section class="page-header" aria-labelledby="page-title">
             <h1 id="page-title">About Me</h1>
@@ -55,13 +60,39 @@
 
         <!-- About Content -->
         <article class="about-content">
-            <section class="about-section" aria-labelledby="background-heading">
-                <h2 id="background-heading">My Background</h2>
-                <p>Hello! I'm Darshan, an Information Science and Engineering student with a passion for creating modern, accessible web applications. I'm dedicated to building solutions that not only function well but also provide excellent user experiences for everyone, regardless of their abilities.</p>
-                <p>My journey in web development started with a fascination for how the internet works, and it has evolved into a comprehensive understanding of full-stack development. I believe in writing clean, semantic code that follows industry best practices and accessibility standards.</p>
-            </section>
 
-            <section class="about-section" aria-labelledby="interests-heading">
+            <!-- CSS GRID intro: bio text + quick-stats card -->
+            <div class="about-intro-grid fade-in-section">
+                <div>
+                    <section class="about-section" aria-labelledby="background-heading">
+                        <h2 id="background-heading">My Background</h2>
+                        <p>Hello! I'm Darshan, an Information Science and Engineering student with a passion for creating modern, accessible web applications. I'm dedicated to building solutions that not only function well but also provide excellent user experiences for everyone, regardless of their abilities.</p>
+                        <p>My journey in web development started with a fascination for how the internet works, and it has evolved into a comprehensive understanding of full-stack development. I believe in writing clean, semantic code that follows industry best practices and accessibility standards.</p>
+                    </section>
+                </div>
+
+                <!-- Quick-stats card — CSS Grid 2×2 inside -->
+                <div class="about-quick-stats" aria-label="Quick stats">
+                    <div class="stat-item">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Years Learning</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">Curiosity</span>
+                    </div>
+                </div>
+            </div>
+
+            <section class="about-section fade-in-section" aria-labelledby="interests-heading">
                 <h2 id="interests-heading">My Interests</h2>
                 <p>I'm passionate about several areas within technology:</p>
                 <ul class="interests-list">
@@ -72,7 +103,7 @@
                 </ul>
             </section>
 
-            <section class="about-section" aria-labelledby="philosophy-heading">
+            <section class="about-section fade-in-section" aria-labelledby="philosophy-heading">
                 <h2 id="philosophy-heading">My Philosophy</h2>
                 <p>I believe that great web development is more than just writing code. It's about:</p>
                 <ol class="philosophy-list">
@@ -84,7 +115,7 @@
                 </ol>
             </section>
 
-            <section class="about-section" aria-labelledby="education-heading">
+            <section class="about-section fade-in-section" aria-labelledby="education-heading">
                 <h2 id="education-heading">Education</h2>
                 <p>I am currently pursuing my degree in Information Science and Engineering, where I've gained comprehensive knowledge in:</p>
                 <ul class="education-list">
@@ -97,7 +128,7 @@
                 </ul>
             </section>
 
-            <section class="about-section" aria-labelledby="continuous-learning-heading">
+            <section class="about-section fade-in-section" aria-labelledby="continuous-learning-heading">
                 <h2 id="continuous-learning-heading">Continuous Learning</h2>
                 <p>The technology landscape is constantly evolving, and I'm committed to staying current with the latest trends and best practices. I regularly explore new frameworks, tools, and methodologies to improve my craft and deliver better solutions.</p>
                 <p>My current focus areas include:</p>
@@ -109,24 +140,26 @@
                     <li>Cloud technologies and deployment</li>
                 </ul>
             </section>
+
         </article>
 
-        <!-- Call to Action -->
-        <section class="cta-section" aria-labelledby="connect-heading">
+        <!-- CTA -->
+        <section class="cta-section fade-in-section" aria-labelledby="connect-heading">
             <h2 id="connect-heading">Let's Connect</h2>
             <p>I'm always interested in hearing about new projects and opportunities. Feel free to reach out!</p>
             <a href="contact.html" class="cta-button">Get In Touch</a>
         </section>
+
     </main>
 
-    <!-- Footer -->
+    <!-- ===== FOOTER ===== -->
     <footer role="contentinfo">
         <div class="footer-content">
             <div class="footer-section">
                 <h3>Darshan</h3>
-                <p>Web Developer & Full-Stack Developer</p>
+                <p>Web Developer &amp; Full-Stack Developer</p>
             </div>
-            
+
             <nav aria-label="Footer navigation">
                 <h3>Quick Links</h3>
                 <ul class="footer-links">
@@ -140,21 +173,20 @@
             <nav aria-label="Social media links">
                 <h3>Connect</h3>
                 <ul class="social-links">
-                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                    <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                    <li><a href="https://github.com"   target="_blank" rel="noopener noreferrer">GitHub   <span class="sr-only">(opens in new tab)</span></a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in new tab)</span></a></li>
+                    <li><a href="https://twitter.com"  target="_blank" rel="noopener noreferrer">Twitter  <span class="sr-only">(opens in new tab)</span></a></li>
                 </ul>
             </nav>
         </div>
 
         <div class="footer-bottom">
             <p>&copy; 2024 Darshan. All rights reserved.</p>
-            <address>
-                For inquiries, contact: <a href="mailto:darshan@example.com">darshan@example.com</a>
-            </address>
+            <address>Contact: <a href="mailto:darshan@example.com">darshan@example.com</a></address>
         </div>
     </footer>
 
+    <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll back to top">↑</button>
     <script src="js/script.js"></script>
 </body>
 </html>

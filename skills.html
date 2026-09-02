@@ -3,50 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Darshan's skills - HTML5, CSS3, JavaScript, React, Node.js, MongoDB, Python, Java, and more">
+    <meta name="description" content="Darshan's skills — HTML5, CSS3, JavaScript, React, Node.js, MongoDB, Python, Java, and more. Comprehensive technical skill set overview.">
     <meta name="keywords" content="skills, web development, programming, frontend, backend, full-stack">
     <meta name="author" content="Darshan">
-    <title>Skills - Darshan's Portfolio</title>
+    <title>Skills — Darshan's Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-    <!-- Skip to main content link -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Header with Navigation -->
+    <!-- ===== HEADER ===== -->
     <header role="banner">
         <div class="header-container">
             <div class="logo">
                 <h1>Darshan</h1>
                 <p class="tagline">Web Developer</p>
             </div>
-            
-            <!-- Mobile Menu Button -->
-            <button 
-                type="button" 
-                class="menu-toggle" 
-                aria-label="Toggle navigation menu" 
-                aria-expanded="false" 
-                aria-controls="primary-nav">
+
+            <div class="nav-wrapper">
+                <nav id="primary-nav" aria-label="Primary navigation">
+                    <ul class="nav-list">
+                        <li><a href="index.html"    class="nav-link">Home</a></li>
+                        <li><a href="about.html"    class="nav-link">About</a></li>
+                        <li><a href="projects.html" class="nav-link">Projects</a></li>
+                        <li><a href="skills.html"   class="nav-link active" aria-current="page">Skills</a></li>
+                        <li><a href="contact.html"  class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <button class="theme-toggle" id="theme-toggle"
+                        aria-label="Switch to dark mode" title="Toggle theme">
+                    <span class="theme-toggle-icon visible" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle-icon hidden"  aria-hidden="true">☀️</span>
+                </button>
+            </div>
+
+            <button type="button"
+                    class="menu-toggle"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="primary-nav">
                 <span class="hamburger"></span>
             </button>
-            
-            <!-- Primary Navigation -->
-            <nav id="primary-nav" aria-label="Primary navigation">
-                <ul class="nav-list">
-                    <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About</a></li>
-                    <li><a href="projects.html" class="nav-link">Projects</a></li>
-                    <li><a href="skills.html" class="nav-link active" aria-current="page">Skills</a></li>
-                    <li><a href="contact.html" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
         </div>
     </header>
 
-    <!-- Main Content -->
+    <!-- ===== MAIN ===== -->
     <main id="main-content">
+
         <!-- Page Header -->
         <section class="page-header" aria-labelledby="page-title">
             <h1 id="page-title">My Skills</h1>
@@ -55,19 +60,20 @@
 
         <!-- Skills Content -->
         <section class="skills-content" aria-labelledby="skills-intro">
-            <p id="skills-intro">I have developed a diverse skill set across frontend, backend, and full-stack development. Below is a detailed breakdown of my technical expertise.</p>
+            <p id="skills-intro" class="fade-in-section">I have developed a diverse skill set across frontend, backend, and full-stack development. Below is a detailed breakdown of my technical expertise.</p>
 
-            <!-- Frontend Skills -->
-            <section class="skill-category-section" aria-labelledby="frontend-heading">
+            <!-- ── Frontend Skills ── -->
+            <section class="skill-category-section fade-in-section" aria-labelledby="frontend-heading">
                 <h2 id="frontend-heading">Frontend Development</h2>
                 <p>Building beautiful, responsive, and accessible user interfaces with modern web technologies.</p>
-                
+
+                <!-- CSS GRID auto-fit skill cards -->
                 <div class="skills-grid">
                     <article class="skill-card">
                         <h3>HTML5</h3>
                         <p class="skill-level">Advanced</p>
                         <p>Semantic markup, accessibility, SEO optimization, form validation, and Web APIs</p>
-                        <div class="skill-bar" aria-label="Proficiency level 95 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="HTML5 proficiency: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 95%"></div>
                         </div>
                     </article>
@@ -76,7 +82,7 @@
                         <h3>CSS3</h3>
                         <p class="skill-level">Advanced</p>
                         <p>Responsive design, Flexbox, Grid, animations, transitions, and modern layout techniques</p>
-                        <div class="skill-bar" aria-label="Proficiency level 90 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="CSS3 proficiency: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 90%"></div>
                         </div>
                     </article>
@@ -85,7 +91,7 @@
                         <h3>JavaScript</h3>
                         <p class="skill-level">Advanced</p>
                         <p>ES6+, async programming, DOM manipulation, event handling, and performance optimization</p>
-                        <div class="skill-bar" aria-label="Proficiency level 92 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="JavaScript proficiency: 92%" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 92%"></div>
                         </div>
                     </article>
@@ -94,24 +100,24 @@
                         <h3>React</h3>
                         <p class="skill-level">Intermediate</p>
                         <p>Component architecture, hooks, state management, and modern React patterns</p>
-                        <div class="skill-bar" aria-label="Proficiency level 85 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="React proficiency: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 85%"></div>
                         </div>
                     </article>
                 </div>
             </section>
 
-            <!-- Backend Skills -->
-            <section class="skill-category-section" aria-labelledby="backend-heading">
+            <!-- ── Backend Skills ── -->
+            <section class="skill-category-section fade-in-section" aria-labelledby="backend-heading">
                 <h2 id="backend-heading">Backend Development</h2>
                 <p>Building robust server-side applications and REST APIs with modern backend technologies.</p>
-                
+
                 <div class="skills-grid">
                     <article class="skill-card">
                         <h3>Node.js</h3>
                         <p class="skill-level">Intermediate</p>
                         <p>Express.js, middleware, routing, RESTful APIs, and server-side logic</p>
-                        <div class="skill-bar" aria-label="Proficiency level 82 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="Node.js proficiency: 82%" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 82%"></div>
                         </div>
                     </article>
@@ -120,7 +126,7 @@
                         <h3>Python</h3>
                         <p class="skill-level">Intermediate</p>
                         <p>Core language, data structures, algorithms, and scripting</p>
-                        <div class="skill-bar" aria-label="Proficiency level 80 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="Python proficiency: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 80%"></div>
                         </div>
                     </article>
@@ -129,7 +135,7 @@
                         <h3>Java</h3>
                         <p class="skill-level">Intermediate</p>
                         <p>Object-oriented programming, data structures, and application development</p>
-                        <div class="skill-bar" aria-label="Proficiency level 78 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="Java proficiency: 78%" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 78%"></div>
                         </div>
                     </article>
@@ -138,24 +144,24 @@
                         <h3>MongoDB</h3>
                         <p class="skill-level">Intermediate</p>
                         <p>Document databases, queries, aggregation, and data modeling</p>
-                        <div class="skill-bar" aria-label="Proficiency level 80 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="MongoDB proficiency: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 80%"></div>
                         </div>
                     </article>
                 </div>
             </section>
 
-            <!-- Tools & Technologies -->
-            <section class="skill-category-section" aria-labelledby="tools-heading">
-                <h2 id="tools-heading">Tools & Technologies</h2>
+            <!-- ── Tools & Technologies ── -->
+            <section class="skill-category-section fade-in-section" aria-labelledby="tools-heading">
+                <h2 id="tools-heading">Tools &amp; Technologies</h2>
                 <p>Development tools and technologies that enhance productivity and code quality.</p>
-                
+
                 <div class="skills-grid">
                     <article class="skill-card">
-                        <h3>Git & GitHub</h3>
+                        <h3>Git &amp; GitHub</h3>
                         <p class="skill-level">Advanced</p>
                         <p>Version control, repositories, branching, pull requests, and collaboration</p>
-                        <div class="skill-bar" aria-label="Proficiency level 90 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="Git proficiency: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 90%"></div>
                         </div>
                     </article>
@@ -164,7 +170,7 @@
                         <h3>REST APIs</h3>
                         <p class="skill-level">Advanced</p>
                         <p>API design, HTTP methods, request/response handling, and integration</p>
-                        <div class="skill-bar" aria-label="Proficiency level 88 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="REST APIs proficiency: 88%" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 88%"></div>
                         </div>
                     </article>
@@ -173,7 +179,7 @@
                         <h3>Web Accessibility</h3>
                         <p class="skill-level">Advanced</p>
                         <p>WCAG guidelines, semantic HTML, ARIA attributes, and accessibility testing</p>
-                        <div class="skill-bar" aria-label="Proficiency level 92 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="Web Accessibility proficiency: 92%" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 92%"></div>
                         </div>
                     </article>
@@ -182,18 +188,19 @@
                         <h3>Responsive Design</h3>
                         <p class="skill-level">Advanced</p>
                         <p>Mobile-first approach, media queries, and cross-device optimization</p>
-                        <div class="skill-bar" aria-label="Proficiency level 93 out of 100">
+                        <div class="skill-bar" role="progressbar" aria-label="Responsive Design proficiency: 93%" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100">
                             <div class="skill-progress" style="width: 93%"></div>
                         </div>
                     </article>
                 </div>
             </section>
 
-            <!-- Additional Skills -->
-            <section class="skill-category-section" aria-labelledby="additional-heading">
+            <!-- ── Additional Expertise ── -->
+            <section class="skill-category-section fade-in-section" aria-labelledby="additional-heading">
                 <h2 id="additional-heading">Additional Expertise</h2>
                 <p>Other areas of knowledge and professional skills.</p>
-                
+
+                <!-- CSS GRID 3-col list -->
                 <div class="skills-list">
                     <div class="skills-column">
                         <h3>Development Practices</h3>
@@ -229,24 +236,26 @@
                     </div>
                 </div>
             </section>
+
         </section>
 
-        <!-- Call to Action -->
-        <section class="cta-section" aria-labelledby="cta-heading">
+        <!-- CTA -->
+        <section class="cta-section fade-in-section" aria-labelledby="cta-heading">
             <h2 id="cta-heading">Ready to Work Together?</h2>
             <p>I'm equipped to handle diverse web development projects. Let's discuss your needs!</p>
             <a href="contact.html" class="cta-button">Contact Me</a>
         </section>
+
     </main>
 
-    <!-- Footer -->
+    <!-- ===== FOOTER ===== -->
     <footer role="contentinfo">
         <div class="footer-content">
             <div class="footer-section">
                 <h3>Darshan</h3>
-                <p>Web Developer & Full-Stack Developer</p>
+                <p>Web Developer &amp; Full-Stack Developer</p>
             </div>
-            
+
             <nav aria-label="Footer navigation">
                 <h3>Quick Links</h3>
                 <ul class="footer-links">
@@ -260,21 +269,20 @@
             <nav aria-label="Social media links">
                 <h3>Connect</h3>
                 <ul class="social-links">
-                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                    <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                    <li><a href="https://github.com"   target="_blank" rel="noopener noreferrer">GitHub   <span class="sr-only">(opens in new tab)</span></a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in new tab)</span></a></li>
+                    <li><a href="https://twitter.com"  target="_blank" rel="noopener noreferrer">Twitter  <span class="sr-only">(opens in new tab)</span></a></li>
                 </ul>
             </nav>
         </div>
 
         <div class="footer-bottom">
             <p>&copy; 2024 Darshan. All rights reserved.</p>
-            <address>
-                For inquiries, contact: <a href="mailto:darshan@example.com">darshan@example.com</a>
-            </address>
+            <address>Contact: <a href="mailto:darshan@example.com">darshan@example.com</a></address>
         </div>
     </footer>
 
+    <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll back to top">↑</button>
     <script src="js/script.js"></script>
 </body>
 </html>

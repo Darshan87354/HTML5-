@@ -3,68 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Darshan's portfolio - Web Developer and Full-Stack Developer specializing in modern web technologies">
-    <meta name="keywords" content="web development, full-stack developer, HTML5, CSS3, JavaScript, React, Node.js">
+    <meta name="description" content="Darshan's portfolio — Web Developer and Full-Stack Developer specializing in modern, accessible web technologies. HTML5, CSS3, JavaScript, React, Node.js.">
+    <meta name="keywords" content="web development, full-stack developer, HTML5, CSS3, JavaScript, React, Node.js, portfolio">
     <meta name="author" content="Darshan">
-    <title>Darshan - Web Developer Portfolio</title>
+    <!-- Open Graph -->
+    <meta property="og:title" content="Darshan — Web Developer Portfolio">
+    <meta property="og:description" content="Full-Stack Developer specializing in modern, accessible web applications.">
+    <meta property="og:type" content="website">
+    <title>Darshan — Web Developer Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-    <!-- Skip to main content link -->
+    <!-- Skip to main content -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Header with Navigation -->
+    <!-- ===== HEADER ===== -->
     <header role="banner">
         <div class="header-container">
             <div class="logo">
                 <h1>Darshan</h1>
                 <p class="tagline">Web Developer</p>
             </div>
-            
-            <!-- Mobile Menu Button -->
-            <button 
-                type="button" 
-                class="menu-toggle" 
-                aria-label="Toggle navigation menu" 
-                aria-expanded="false" 
-                aria-controls="primary-nav">
+
+            <div class="nav-wrapper">
+                <!-- Primary Navigation -->
+                <nav id="primary-nav" aria-label="Primary navigation">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="projects.html" class="nav-link">Projects</a></li>
+                        <li><a href="skills.html" class="nav-link">Skills</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="theme-toggle"
+                        aria-label="Switch to dark mode" title="Toggle theme">
+                    <span class="theme-toggle-icon visible" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle-icon hidden"  aria-hidden="true">☀️</span>
+                </button>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button type="button"
+                    class="menu-toggle"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="primary-nav">
                 <span class="hamburger"></span>
             </button>
-            
-            <!-- Primary Navigation -->
-            <nav id="primary-nav" aria-label="Primary navigation">
-                <ul class="nav-list">
-                    <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About</a></li>
-                    <li><a href="projects.html" class="nav-link">Projects</a></li>
-                    <li><a href="skills.html" class="nav-link">Skills</a></li>
-                    <li><a href="contact.html" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
         </div>
     </header>
 
-    <!-- Main Content -->
+    <!-- ===== MAIN ===== -->
     <main id="main-content">
-        <!-- Hero Section -->
-        <section class="hero" aria-labelledby="hero-heading">
+
+        <!-- HERO SECTION — CSS Grid 2-column on desktop -->
+        <section class="hero fade-in-section" aria-labelledby="hero-heading">
             <div class="hero-content">
-                <h2 id="hero-heading">Welcome to My Portfolio</h2>
-                <p>I'm a passionate Information Science and Engineering student specializing in web development and full-stack technologies.</p>
-                <p>Explore my work and get in touch to collaborate on your next project.</p>
-                <a href="projects.html" class="cta-button">View My Projects</a>
+                <span class="section-label">Available for work</span>
+                <h2 id="hero-heading">Hi, I'm Darshan 👋<br>I Build for the Web</h2>
+                <p>I'm a passionate Information Science &amp; Engineering student specializing in full-stack web development. I create modern, accessible, and performant web applications.</p>
+                <p>Let's turn your ideas into reality with clean code and great user experiences.</p>
+
+                <!-- Hero badges — tech tags (FLEXBOX) -->
+                <div class="hero-badges" aria-label="Technologies I work with">
+                    <span class="badge">HTML5</span>
+                    <span class="badge">CSS3</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">React</span>
+                    <span class="badge">Node.js</span>
+                </div>
+
+                <!-- CTA buttons (FLEXBOX) -->
+                <div class="hero-cta">
+                    <a href="projects.html" class="cta-button">View My Projects</a>
+                    <a href="about.html" class="secondary-button">About Me</a>
+                </div>
+            </div>
+
+            <!-- Hero visual (hidden on mobile, shown on desktop via CSS) -->
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-avatar">👨‍💻</div>
             </div>
         </section>
 
-        <!-- Featured Projects Preview -->
+        <!-- FEATURED PROJECTS — CSS Grid -->
         <section class="featured-projects" aria-labelledby="featured-heading">
-            <h2 id="featured-heading">Featured Projects</h2>
+            <h2 id="featured-heading" class="fade-in-section">Featured Projects</h2>
+
+            <!-- CSS GRID auto-fit -->
             <div class="projects-grid">
-                <article class="project-card">
+                <article class="project-card fade-in-section">
                     <h3>E-Commerce Platform</h3>
-                    <p>A full-stack e-commerce application built with React and Node.js</p>
-                    <ul class="tech-stack">
+                    <p>A full-stack e-commerce application with product browsing, cart management, and user authentication built with React and Node.js.</p>
+                    <ul class="tech-stack" aria-label="Technologies used">
                         <li>React</li>
                         <li>Node.js</li>
                         <li>MongoDB</li>
@@ -72,10 +107,10 @@
                     <a href="projects.html#ecommerce-project" class="card-link">Learn more</a>
                 </article>
 
-                <article class="project-card">
+                <article class="project-card fade-in-section">
                     <h3>Portfolio Website</h3>
-                    <p>A semantic HTML5 portfolio demonstrating accessibility and SEO best practices</p>
-                    <ul class="tech-stack">
+                    <p>A semantic HTML5 portfolio demonstrating accessibility, SEO best practices, and advanced CSS3 responsive design techniques.</p>
+                    <ul class="tech-stack" aria-label="Technologies used">
                         <li>HTML5</li>
                         <li>CSS3</li>
                         <li>JavaScript</li>
@@ -83,10 +118,10 @@
                     <a href="projects.html#portfolio-project" class="card-link">Learn more</a>
                 </article>
 
-                <article class="project-card">
+                <article class="project-card fade-in-section">
                     <h3>Task Manager App</h3>
-                    <p>An interactive task management application with local storage</p>
-                    <ul class="tech-stack">
+                    <p>An interactive task management application with local storage persistence, filtering, and an accessible, keyboard-friendly interface.</p>
+                    <ul class="tech-stack" aria-label="Technologies used">
                         <li>HTML5</li>
                         <li>CSS3</li>
                         <li>JavaScript</li>
@@ -94,15 +129,18 @@
                     <a href="projects.html#taskmanager-project" class="card-link">Learn more</a>
                 </article>
             </div>
+
             <div class="view-all">
                 <a href="projects.html" class="secondary-button">View All Projects</a>
             </div>
         </section>
 
-        <!-- Key Skills Preview -->
-        <section class="skills-preview" aria-labelledby="skills-heading">
+        <!-- SKILLS PREVIEW — CSS Grid -->
+        <section class="skills-preview fade-in-section" aria-labelledby="skills-heading">
             <h2 id="skills-heading">My Skills</h2>
-            <p>I specialize in building modern, accessible web applications with focus on semantic HTML and user experience.</p>
+            <p>I specialize in building modern, accessible web applications with a focus on semantic HTML, performance, and user experience.</p>
+
+            <!-- CSS GRID auto-fit categories -->
             <div class="skills-showcase">
                 <div class="skill-category">
                     <h3>Frontend</h3>
@@ -122,35 +160,38 @@
                     </ul>
                 </div>
                 <div class="skill-category">
-                    <h3>Tools & Technologies</h3>
+                    <h3>Tools</h3>
                     <ul>
                         <li>MongoDB</li>
-                        <li>Git & GitHub</li>
+                        <li>Git &amp; GitHub</li>
                         <li>REST APIs</li>
                     </ul>
                 </div>
             </div>
+
             <div class="view-all">
                 <a href="skills.html" class="secondary-button">View Detailed Skills</a>
             </div>
         </section>
 
-        <!-- Call to Action -->
-        <section class="cta-section" aria-labelledby="cta-heading">
+        <!-- CTA SECTION -->
+        <section class="cta-section fade-in-section" aria-labelledby="cta-heading">
             <h2 id="cta-heading">Let's Work Together</h2>
-            <p>I'm interested in collaborative projects and opportunities to contribute to innovative web solutions.</p>
+            <p>I'm interested in collaborative projects and opportunities to contribute to innovative web solutions. Open to full-time roles and freelance work.</p>
             <a href="contact.html" class="cta-button">Get In Touch</a>
         </section>
+
     </main>
 
-    <!-- Footer -->
+    <!-- ===== FOOTER ===== -->
     <footer role="contentinfo">
+        <!-- CSS GRID footer layout -->
         <div class="footer-content">
             <div class="footer-section">
                 <h3>Darshan</h3>
-                <p>Web Developer & Full-Stack Developer</p>
+                <p>Web Developer &amp; Full-Stack Developer crafting accessible, performant, and modern web experiences.</p>
             </div>
-            
+
             <nav aria-label="Footer navigation">
                 <h3>Quick Links</h3>
                 <ul class="footer-links">
@@ -164,20 +205,38 @@
             <nav aria-label="Social media links">
                 <h3>Connect</h3>
                 <ul class="social-links">
-                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                    <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                    <li>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                            GitHub <span class="sr-only">(opens in new tab)</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+                            LinkedIn <span class="sr-only">(opens in new tab)</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                            Twitter <span class="sr-only">(opens in new tab)</span>
+                        </a>
+                    </li>
                 </ul>
             </nav>
         </div>
 
+        <!-- FLEXBOX footer bottom bar -->
         <div class="footer-bottom">
             <p>&copy; 2024 Darshan. All rights reserved.</p>
             <address>
-                For inquiries, contact: <a href="mailto:darshan@example.com">darshan@example.com</a>
+                Contact: <a href="mailto:darshan@example.com">darshan@example.com</a>
             </address>
         </div>
     </footer>
+
+    <!-- Scroll-to-top button -->
+    <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll back to top">
+        ↑
+    </button>
 
     <script src="js/script.js"></script>
 </body>

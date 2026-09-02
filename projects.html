@@ -3,70 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio projects by Darshan - featuring e-commerce platforms, semantic portfolios, and interactive applications built with modern web technologies">
+    <meta name="description" content="Portfolio projects by Darshan — featuring e-commerce platforms, semantic portfolios, and interactive applications built with modern web technologies.">
     <meta name="keywords" content="projects, portfolio, web development, React, Node.js, JavaScript">
     <meta name="author" content="Darshan">
-    <title>Projects - Darshan's Portfolio</title>
+    <title>Projects — Darshan's Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-    <!-- Skip to main content link -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Header with Navigation -->
+    <!-- ===== HEADER ===== -->
     <header role="banner">
         <div class="header-container">
             <div class="logo">
                 <h1>Darshan</h1>
                 <p class="tagline">Web Developer</p>
             </div>
-            
-            <!-- Mobile Menu Button -->
-            <button 
-                type="button" 
-                class="menu-toggle" 
-                aria-label="Toggle navigation menu" 
-                aria-expanded="false" 
-                aria-controls="primary-nav">
+
+            <div class="nav-wrapper">
+                <nav id="primary-nav" aria-label="Primary navigation">
+                    <ul class="nav-list">
+                        <li><a href="index.html"    class="nav-link">Home</a></li>
+                        <li><a href="about.html"    class="nav-link">About</a></li>
+                        <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+                        <li><a href="skills.html"   class="nav-link">Skills</a></li>
+                        <li><a href="contact.html"  class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <button class="theme-toggle" id="theme-toggle"
+                        aria-label="Switch to dark mode" title="Toggle theme">
+                    <span class="theme-toggle-icon visible" aria-hidden="true">🌙</span>
+                    <span class="theme-toggle-icon hidden"  aria-hidden="true">☀️</span>
+                </button>
+            </div>
+
+            <button type="button"
+                    class="menu-toggle"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="primary-nav">
                 <span class="hamburger"></span>
             </button>
-            
-            <!-- Primary Navigation -->
-            <nav id="primary-nav" aria-label="Primary navigation">
-                <ul class="nav-list">
-                    <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About</a></li>
-                    <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
-                    <li><a href="skills.html" class="nav-link">Skills</a></li>
-                    <li><a href="contact.html" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
         </div>
     </header>
 
-    <!-- Main Content -->
+    <!-- ===== MAIN ===== -->
     <main id="main-content">
+
         <!-- Page Header -->
         <section class="page-header" aria-labelledby="page-title">
             <h1 id="page-title">My Projects</h1>
             <p>A showcase of web development projects demonstrating my skills and expertise</p>
         </section>
 
-        <!-- Projects List -->
+        <!-- Projects list section -->
         <section class="projects-section" aria-labelledby="projects-heading">
             <h2 id="projects-heading">Featured Work</h2>
 
-            <!-- Project 1: E-Commerce Platform -->
-            <article class="project-item" id="ecommerce-project">
+            <!-- Project 1: E-Commerce -->
+            <article class="project-item fade-in-section" id="ecommerce-project">
                 <div class="project-header">
                     <h3>E-Commerce Platform</h3>
                     <span class="project-year">2024</span>
                 </div>
-                
+
                 <div class="project-body">
                     <p>A complete e-commerce solution featuring product browsing, shopping cart management, and user authentication. Built with a focus on user experience and performance optimization.</p>
-                    
+
                     <h4>Key Features</h4>
                     <ul class="features-list">
                         <li>Product catalog with filtering and search functionality</li>
@@ -75,7 +80,7 @@
                         <li>Responsive design for all devices</li>
                         <li>Payment integration</li>
                     </ul>
-                    
+
                     <h4>Technologies Used</h4>
                     <ul class="tech-list">
                         <li>React with hooks</li>
@@ -84,55 +89,59 @@
                         <li>CSS3 for responsive design</li>
                     </ul>
 
+                    <!-- FLEXBOX: button row -->
                     <div class="project-links">
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="link-button">View on GitHub</a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                           class="link-button">View on GitHub <span class="sr-only">(opens in new tab)</span></a>
                     </div>
                 </div>
             </article>
 
-            <!-- Project 2: Portfolio Website -->
-            <article class="project-item" id="portfolio-project">
+            <!-- Project 2: Portfolio -->
+            <article class="project-item fade-in-section" id="portfolio-project">
                 <div class="project-header">
                     <h3>Semantic Portfolio Website</h3>
                     <span class="project-year">2024</span>
                 </div>
-                
+
                 <div class="project-body">
                     <p>This portfolio website demonstrating best practices in semantic HTML5, web accessibility (WCAG AA), and SEO optimization. Built with vanilla HTML, CSS, and JavaScript for optimal performance.</p>
-                    
+
                     <h4>Key Features</h4>
                     <ul class="features-list">
                         <li>Fully semantic HTML5 structure</li>
                         <li>WCAG accessibility compliance</li>
-                        <li>Mobile-first responsive design</li>
+                        <li>Mobile-first responsive design with CSS Grid and Flexbox</li>
                         <li>Keyboard navigation support</li>
                         <li>Screen reader friendly</li>
                         <li>SEO optimized with proper meta tags</li>
+                        <li>Light/dark theme with localStorage persistence</li>
                     </ul>
-                    
+
                     <h4>Technologies Used</h4>
                     <ul class="tech-list">
                         <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>Vanilla JavaScript</li>
+                        <li>CSS3 (Grid, Flexbox, Custom Properties)</li>
+                        <li>Vanilla JavaScript (ES6+)</li>
                     </ul>
 
                     <div class="project-links">
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="link-button">View on GitHub</a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                           class="link-button">View on GitHub <span class="sr-only">(opens in new tab)</span></a>
                     </div>
                 </div>
             </article>
 
             <!-- Project 3: Task Manager -->
-            <article class="project-item" id="taskmanager-project">
+            <article class="project-item fade-in-section" id="taskmanager-project">
                 <div class="project-header">
                     <h3>Interactive Task Manager</h3>
                     <span class="project-year">2024</span>
                 </div>
-                
+
                 <div class="project-body">
                     <p>A lightweight task management application with real-time synchronization and local storage. Perfect for organizing daily tasks with an intuitive and accessible interface.</p>
-                    
+
                     <h4>Key Features</h4>
                     <ul class="features-list">
                         <li>Add, edit, and delete tasks</li>
@@ -142,7 +151,7 @@
                         <li>Keyboard accessible</li>
                         <li>Clean, modern interface</li>
                     </ul>
-                    
+
                     <h4>Technologies Used</h4>
                     <ul class="tech-list">
                         <li>HTML5</li>
@@ -151,28 +160,31 @@
                     </ul>
 
                     <div class="project-links">
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="link-button">View on GitHub</a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                           class="link-button">View on GitHub <span class="sr-only">(opens in new tab)</span></a>
                     </div>
                 </div>
             </article>
+
         </section>
 
-        <!-- Call to Action -->
-        <section class="cta-section" aria-labelledby="cta-heading">
+        <!-- CTA -->
+        <section class="cta-section fade-in-section" aria-labelledby="cta-heading">
             <h2 id="cta-heading">Interested in Collaborating?</h2>
             <p>I'm open to new projects and opportunities. Let's create something amazing together!</p>
             <a href="contact.html" class="cta-button">Start a Project</a>
         </section>
+
     </main>
 
-    <!-- Footer -->
+    <!-- ===== FOOTER ===== -->
     <footer role="contentinfo">
         <div class="footer-content">
             <div class="footer-section">
                 <h3>Darshan</h3>
-                <p>Web Developer & Full-Stack Developer</p>
+                <p>Web Developer &amp; Full-Stack Developer</p>
             </div>
-            
+
             <nav aria-label="Footer navigation">
                 <h3>Quick Links</h3>
                 <ul class="footer-links">
@@ -186,21 +198,20 @@
             <nav aria-label="Social media links">
                 <h3>Connect</h3>
                 <ul class="social-links">
-                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                    <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                    <li><a href="https://github.com"   target="_blank" rel="noopener noreferrer">GitHub   <span class="sr-only">(opens in new tab)</span></a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in new tab)</span></a></li>
+                    <li><a href="https://twitter.com"  target="_blank" rel="noopener noreferrer">Twitter  <span class="sr-only">(opens in new tab)</span></a></li>
                 </ul>
             </nav>
         </div>
 
         <div class="footer-bottom">
             <p>&copy; 2024 Darshan. All rights reserved.</p>
-            <address>
-                For inquiries, contact: <a href="mailto:darshan@example.com">darshan@example.com</a>
-            </address>
+            <address>Contact: <a href="mailto:darshan@example.com">darshan@example.com</a></address>
         </div>
     </footer>
 
+    <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll back to top">↑</button>
     <script src="js/script.js"></script>
 </body>
 </html>
